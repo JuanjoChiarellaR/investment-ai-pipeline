@@ -1,0 +1,16 @@
+other_services:
+  object_manager: True   # crear/modificar DB, schemas, tablas
+  query_manager: True    # ejecutar SQL (carga de datos, cálculo de KPIs)
+  semantic_manager: True # para la Semantic View más adelante
+sql_statement_permissions:
+  - Create: True
+  - Insert: True
+  - Select: True
+  - Alter: True
+  - Update: True
+  - Merge: True
+  - Describe: True
+  - Use: True
+  - Drop: True
+  - Delete: False   # bloqueado por seguridad, lo habilitamos si hace falta
+  - Unknown: False
