@@ -7,3 +7,7 @@ All agent logic must be implemented as persistent, version-controlled Python fil
 - If an agent's logic grows complex enough to warrant separation, organize as a package instead (e.g. `scripts/market_data/` with submodules) — a single file is acceptable while scope stays small.
 - Scripts must be runnable standalone (`python scripts/<agent>.py`) and callable with parameters for their different modes.
 - Dependencies are tracked in a root-level `requirements.txt` so scripts stay reproducible outside a Claude Code session.
+
+## SQL persistence (extends code persistence convention)
+Any DDL/DML beyond simple ad-hoc queries must be saved as versioned .sql files under sql/,
+not run only as one-off MCP tool calls. This applies alongside the Python persistence rule above.

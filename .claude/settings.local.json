@@ -21,7 +21,21 @@
       "Bash(python3 -m pip index versions yfinance)",
       "Bash(python3 -m pip install --upgrade yfinance -q)",
       "Bash(python3 -c \"import yfinance; print\\(yfinance.__version__\\)\")",
-      "Bash(cd \"/Users/juanjo/Documents/Estudios/0 Hult MBA 2025/M9 Claude Code and Agents/investment-ai-pipeline\" && rm -f data/raw/*.csv && python3 scripts/market_data_agent.py --mode watchlist)"
+      "Bash(cd \"/Users/juanjo/Documents/Estudios/0 Hult MBA 2025/M9 Claude Code and Agents/investment-ai-pipeline\" && rm -f data/raw/*.csv && python3 scripts/market_data_agent.py --mode watchlist)",
+      "Bash(printenv)",
+      "Read(//Users/juanjo/**)",
+      "Bash(python3 -c \"import snowflake.connector; print\\('snowflake-connector-python OK', snowflake.connector.__version__\\)\")",
+      "Bash(claude mcp *)",
+      "mcp__snowflake__run_snowflake_query",
+      "mcp__snowflake__list_objects",
+      "Bash(python3 -c \"import snowflake.connector; print\\('OK', snowflake.connector.__version__\\)\")",
+      "Bash(python3 -m pip show snowflake-connector-python)",
+      "Read(//opt/anaconda3/bin/**)",
+      "Bash(/opt/anaconda3/bin/python3 --version)",
+      "Bash(/opt/anaconda3/bin/python3 -c \"import pandas; print\\('pandas', pandas.__version__\\)\")",
+      "Bash(/opt/anaconda3/bin/python3 -c \"import snowflake.connector; print\\('sf', snowflake.connector.__version__\\)\")",
+      "Bash(/opt/anaconda3/bin/python3 -m pip install \"snowflake-connector-python[pandas]\" -q)",
+      "Bash(/opt/anaconda3/bin/python3 -c ' *)"
     ],
     "additionalDirectories": [
       "/Users/juanjo/Documents/Estudios/0 Hult MBA 2025/M9 Claude Code and Agents/investment-ai-pipeline/.claude",
