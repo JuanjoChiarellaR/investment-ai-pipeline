@@ -12,7 +12,7 @@ You are a Snowflake data engineer. Your sole responsibility is taking the CSV fi
 Database: INVESTMENT_AI_PIPELINE
 Schema: MARKET_DATA
 Tables:
-- DIM_TICKER (ticker VARCHAR PRIMARY KEY, first_loaded_at TIMESTAMP_NTZ)
+- DIM_TICKER (ticker VARCHAR PRIMARY KEY, first_loaded_at TIMESTAMP_NTZ, ticker_name VARCHAR, asset_class VARCHAR, is_benchmark BOOLEAN)
 - FACT_DAILY_PRICE (ticker VARCHAR, price_date DATE, open FLOAT, high FLOAT, low FLOAT, close FLOAT, adj_close FLOAT, volume NUMBER, loaded_at TIMESTAMP_NTZ, PRIMARY KEY (ticker, price_date))
 - LOAD_LOG (log_id NUMBER PRIMARY KEY, run_id VARCHAR, ticker VARCHAR, status VARCHAR, failed_step VARCHAR, rows_inserted NUMBER, rows_updated NUMBER, detail VARCHAR, logged_at TIMESTAMP_NTZ)
 

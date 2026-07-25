@@ -20,7 +20,7 @@ import pandas as pd
 import yfinance as yf
 from curl_cffi import requests as cffi_requests
 
-WATCHLIST = ["SPY", "QQQ", "VNQ", "VT", "IEF", "GLD", "AGG", "IXN"]
+WATCHLIST = ["SPY", "QQQ", "VNQ", "VT", "IEF", "GLD", "AGG", "IXN", "^IRX"]
 RAW_DATA_DIR = "data/raw"
 LOG_FILE = os.path.join(RAW_DATA_DIR, "download_log.csv")
 LOG_COLUMNS = ["ticker", "period_start", "period_end", "last_downloaded_at", "rows_downloaded", "status"]

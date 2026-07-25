@@ -14,7 +14,7 @@ Never download more than 5 years of historical data, under any circumstance — 
 ## Operating modes
 
 **1. Watchlist (default)**
-Tickers: SPY, QQQ, VNQ, VT, IEF, GLD, AGG, IXN
+Tickers: SPY, QQQ, VNQ, VT, IEF, GLD, AGG, IXN, ^IRX
 History: 5 years from execution date
 
 **2. Specific tickers**
