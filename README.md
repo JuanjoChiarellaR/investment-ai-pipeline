@@ -234,9 +234,11 @@ Snowflake: VW_MARKET_ANALYTICS, FACT_CORRELATION_MATRIX
 
 The Power BI report built on top of this pipeline covers four pages: Market Performance Comparison, Risk & Return Analysis, Correlation & Diversification Analysis, and Asset Detail Analysis — each combining the daily-grain Snowflake data with dynamic, filter-context-aware DAX measures.
 
-![Power BI](assets/power-bi-logo.jpeg)
+![Market Performance Comparison](assets/dashboard-performance.png)
 
-The full report — dashboard pages, DAX measure definitions, calculated tables, and screenshots — is documented in a separate, dedicated repository: [power-bi-portfolio/01-financial-markets-analytics](https://github.com/JuanjoChiarellaR/power-bi-portfolio/tree/main/01-financial-markets-analytics).
+*Market Performance Comparison — one of the report's four pages, shown here for context.*
+
+The full report — all four dashboard pages, DAX measure definitions, calculated tables, and additional screenshots — is documented in a separate, dedicated repository: [power-bi-portfolio/01-financial-markets-analytics](https://github.com/JuanjoChiarellaR/power-bi-portfolio/tree/main/01-financial-markets-analytics).
 
 ## Planned Extensions
 
@@ -268,6 +270,7 @@ config/
   tools_config.yaml   Snowflake MCP permission allowlist
 assets/
   power-bi-logo.jpeg
+  dashboard-performance.png   Screenshot of the Power BI report (Market Performance Comparison page)
 ```
 
 ## Getting Started
